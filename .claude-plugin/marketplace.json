@@ -1,13 +1,14 @@
 {
   "name": "yw-claude-marketplace",
-  "version": "1.0.0",
   "description": "Claude marketplace with custom plugins and skills",
-  "owner": "Yoshi Watanabe",
-  "ownerEmail": "yoshiwatanabe@users.noreply.github.com",
+  "owner": {
+    "name": "Yoshi Watanabe",
+    "email": "yoshiwatanabe@users.noreply.github.com"
+  },
   "plugins": [
     {
       "name": "yw-visualizer",
-      "path": "./plugins/yw-visualizer",
+      "source": "./plugins/yw-visualizer",
       "description": "Visualization plugin with hello world skills"
     }
   ]
