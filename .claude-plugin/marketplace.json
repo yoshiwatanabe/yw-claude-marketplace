@@ -10,6 +10,11 @@
       "name": "yw-visualizer",
       "source": "./plugins/yw-visualizer",
       "description": "Visualization plugin with hello world skills"
+    },
+    {
+      "name": "bash-learner",
+      "source": "./plugins/bash-learner",
+      "description": "Bash learning plugin"
     }
   ]
 }
