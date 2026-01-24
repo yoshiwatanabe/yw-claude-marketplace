@@ -1,5 +1,28 @@
 # JSON Schemas for All Diagram Types
 
+## Required Top-Level Fields
+
+All diagram types must include these fields:
+
+```json
+{
+  "type": "hierarchy|flow|network|timeline|matrix",
+  "theme": "classic|modern|scifi|wabisabi",
+  "title": "Diagram Title",
+  "description": "Brief description of what this diagram shows"
+}
+```
+
+**Theme Selection:**
+- `classic` - Original design, academic/formal content
+- `modern` - DEFAULT, clean professional look with dark mode
+- `scifi` - Cyber/tech aesthetic with neon colors and HUD elements
+- `wabisabi` - Japanese zen aesthetic with earth tones and paper texture
+
+If `theme` is omitted, it defaults to `"modern"`.
+
+---
+
 ## Shared Metadata Structure
 
 All diagram types use this optional metadata for styling and behavior:
@@ -26,6 +49,7 @@ Used for parent-child relationships and classifications.
 ```json
 {
   "type": "hierarchy",
+  "theme": "modern",
   "title": "Skill Tree: JavaScript Fundamentals",
   "description": "Learning path for JavaScript basics",
   "root": {
@@ -78,6 +102,7 @@ Used for parent-child relationships and classifications.
 
 **Required Fields:**
 - `type`: "hierarchy"
+- `theme`: "classic"|"modern"|"scifi"|"wabisabi" (optional, defaults to "modern")
 - `root`: Root node object (id, label, description, metadata)
 - `nodes`: Array of child nodes (id, parentId, label, description, metadata)
 
@@ -93,6 +118,7 @@ Used for algorithms, workflows, and sequential processes.
 ```json
 {
   "type": "flow",
+  "theme": "scifi",
   "title": "Text Processing Pipeline",
   "description": "How data flows through grep and pipes",
   "nodes": [
@@ -198,6 +224,7 @@ Used for interconnected concepts and relationships.
 ```json
 {
   "type": "network",
+  "theme": "modern",
   "title": "Text Processing Commands",
   "description": "Relationships between grep, awk, sed, and more",
   "nodes": [
@@ -291,6 +318,7 @@ Used for temporal sequences and milestones.
 ```json
 {
   "type": "timeline",
+  "theme": "modern",
   "title": "JavaScript Learning Path",
   "description": "Timeline of learning milestones",
   "events": [
@@ -374,6 +402,7 @@ Used for comparisons and assessments.
 ```json
 {
   "type": "matrix",
+  "theme": "modern",
   "title": "Programming Language Comparison",
   "description": "Feature comparison across languages",
   "rows": [
