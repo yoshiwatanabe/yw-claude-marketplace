@@ -1,9 +1,7 @@
 ---
 name: bash-learner
 description: An AI-assisted Bash learning system with mnemonics, visuals, and natural language command lookup
-trigger: bashhelp
-version: 1.0.0
-author: tsuyo
+trigger: bashhelp, bashlearner
 ---
 
 # 🐚 Bash Learner Skill
